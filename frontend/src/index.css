@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.str-chat__channel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom, #c9e8c9, #b7e7bb);
+  height: 100%;
+}
+
+.str-chat__container {
+  max-width: 1200px;
+  width: 100%;
+  height: 80% !important;
+  margin: 0 auto !important;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.str-chat__list {
+  background-color: var(--b2, #23272b) !important;
+}
+
+.str-chat__list-notifications {
+  display: none;
+}
+
+.str-chat__message-input {
+  border-top: 1px solid #ddd;
+}
+
+/* Stronger override for card backgrounds and debug border */
+.str-chat__list .card.bg-base-200,
+.str-chat__list .card.bg-base-200 * {
+  background-color: var(--b2, #23272b) !important;
+}
+
+.card.bg-base-200 {
+  background-color: var(--b2, #23272b) !important;
+  border: 2px solid red !important; /* Debug border */
+}
+
+/* Nuclear override for all cards */
+.card {
+  background-color: var(--b2, #23272b) !important;
+}

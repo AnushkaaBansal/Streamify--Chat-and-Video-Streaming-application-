@@ -1,0 +1,9 @@
+apiVersion: streamify.anushkaa.io/v1alpha1
+kind: ChatRoom
+metadata:
+  name: english-hindi-exchange
+spec:
+  members:
+    - user1
+    - user2
+  topic: "English-Hindi Language Exchange" 

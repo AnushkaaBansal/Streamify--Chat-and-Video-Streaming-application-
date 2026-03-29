@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-configmap
+  labels:
+    app: frontend
+data:
+  VITE_STREAM_API_KEY: "nmxz9qeaud4u" 

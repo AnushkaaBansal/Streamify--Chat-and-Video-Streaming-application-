@@ -1,0 +1,43 @@
+apiVersion: streamify.anushkaa.io/v1alpha1
+kind: ChatRoom
+metadata:
+  name: tech-discussion
+  labels:
+    category: technology
+    priority: high
+spec:
+  members:
+    - alice
+    - bob
+    - charlie
+  topic: "Kubernetes and Cloud Native Discussion"
+
+---
+apiVersion: streamify.anushkaa.io/v1alpha1
+kind: ChatRoom
+metadata:
+  name: gaming-lounge
+  labels:
+    category: gaming
+    priority: medium
+spec:
+  members:
+    - gamer1
+    - gamer2
+    - gamer3
+    - gamer4
+  topic: "Gaming and Esports Chat"
+
+---
+apiVersion: streamify.anushkaa.io/v1alpha1
+kind: ChatRoom
+metadata:
+  name: study-group
+  labels:
+    category: education
+    priority: high
+spec:
+  members:
+    - student1
+    - student2
+  topic: "Computer Science Study Group"
